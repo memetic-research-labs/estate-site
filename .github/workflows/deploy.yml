@@ -1,0 +1,44 @@
+# publish on push to main — estate-site is a static mirror; the hub is canon.
+# Pattern copied from statutes-corpus-demo-web ci.yml (the estate house style):
+# token-gated (absent secret skips green, never red), wrangler pinned to a
+# MAJOR (unpinned npx = supply-chain roulette at deploy time), concurrency
+# never kills a half-pushed deploy.
+name: deploy → Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    name: deploy → Pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Stage site (repo root minus infra)
+        run: |
+          mkdir deploy
+          cp *.html *.css *.js *.pdf deploy/ 2>/dev/null || true
+          cp -r svg deploy/
+          cp CNAME deploy/ 2>/dev/null || true
+
+      - name: Deploy
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          npx --yes wrangler@4 pages deploy deploy \
+            --project-name estate-site --branch "${GITHUB_REF_NAME}"
