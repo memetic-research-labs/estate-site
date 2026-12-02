@@ -1,0 +1,5 @@
+# Cloudflare Pages project config — mirrors the house pattern from
+# statutes-corpus-demo-web (that repo's CI asserts this file exists).
+name = "estate-site"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "deploy"
