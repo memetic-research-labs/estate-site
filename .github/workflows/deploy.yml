@@ -37,6 +37,16 @@ jobs:
           cp -r svg deploy/
           cp CNAME deploy/ 2>/dev/null || true
 
+      - name: Ensure Pages project exists
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        # Non-interactive wrangler refuses to deploy to a missing project
+        # (receipt: run 46937039807, 'project "estate-site" does not exist').
+        # create is idempotent-enough: exists => error, swallowed; the Deploy
+        # step then fails loudly if the real cause was a token-permission gap.
+        run: |
+          npx --yes wrangler@4 pages project create estate-site \
+            --production-branch main || true
+
       - name: Deploy
         if: env.CLOUDFLARE_API_TOKEN != ''
         run: |
