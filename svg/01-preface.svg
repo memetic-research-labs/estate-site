@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>preface</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 120 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#a860f0"><tspan x="0" y="12.675">PREFACE</tspan></text>
+    <text transform="matrix(1 0 0 1 120 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">Why this exists</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 120 210)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">I got tired of being two things at once: the bottleneck and the warranty. Every change wanted my hands; every</tspan></text>
+    <text transform="matrix(1 0 0 1 120 238)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">failure wanted my attention. So we split the two. A human owns permission. Machines own execution. Neither can</tspan></text>
+    <text transform="matrix(1 0 0 1 120 266)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">do the other&apos;s job by accident.</tspan></text>
+    <text transform="matrix(1 0 0 1 120 310)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">What follows is the whole deal, drawn rather than described: five personas, the wires between them, and the</tspan></text>
+    <text transform="matrix(1 0 0 1 120 338)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">ladders — up for authority, down for revocation. The plates state facts pinned to receipts; the facing pages</tspan></text>
+    <text transform="matrix(1 0 0 1 120 366)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">state my opinion about why each fact is worth the cost. When the two disagree, believe the receipts and tell</tspan></text>
+    <text transform="matrix(1 0 0 1 120 394)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">me about the prose.</tspan></text>
+    <text transform="matrix(1 0 0 1 120 438)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">We do not trust machines, and that is not a grumble — it is the design. Trust is spend, so we spend it in one</tspan></text>
+    <text transform="matrix(1 0 0 1 120 466)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">currency, in one place: the arming line. Nothing below it needs to be trusted, because nothing below it can</tspan></text>
+    <text transform="matrix(1 0 0 1 120 494)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">sign. Every act leaves a record the other side can read, and every record says what actually happened rather</tspan></text>
+    <text transform="matrix(1 0 0 1 120 522)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">than what was hoped. Receipts, not promises.</tspan></text>
+    <text transform="matrix(1 0 0 1 120 566)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#1a222e"><tspan x="0" y="16.184">It runs on a single machine in a room I own, with keys I rotate and a phone in my pocket. Edison kept a workshop journal;</tspan><tspan x="0" y="36.584">this is ours, typeset.</tspan></text>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" x="0" y="10.472" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"><tspan x="0" y="10.472">Everything in this manual is enforced by code or config, not by trust — and the code that enforces it reviews like anything else.</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 02</tspan></text>
+  </g>
+</svg>

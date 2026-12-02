@@ -1,0 +1,39 @@
+
+:root{--paper:#F4EFE3;--ink:#141A24;--ink2:#1A222E;--hair:#39424F;
+      --v:#A860F0;--p:#F8B0D8;--mut:#8a93a3}
+*{margin:0;box-sizing:border-box}
+body{background:var(--ink);color:#dfe4ec;font:15px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;
+     min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:14px;padding:14px 22px}
+header .wm{font:700 12px/1 Menlo,monospace;letter-spacing:.06em}
+header .wm b:first-child{color:var(--v)} header .wm b:last-child{color:var(--p)}
+header .sp{flex:1}
+header a.btn{color:#cfd5df;text-decoration:none;border:1px solid var(--hair);
+     border-radius:8px;padding:7px 13px;font:11px Menlo,monospace;letter-spacing:.08em}
+header a.btn:hover{border-color:var(--v);color:#fff}
+#bar{height:2px;background:linear-gradient(90deg,var(--v),var(--p));width:var(--w,0%)}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:8px 5vw 0}
+figure{max-width:1280px;width:100%}
+img{width:100%;height:auto;display:block;border-radius:6px;
+    box-shadow:0 20px 60px rgba(0,0,0,.55),0 2px 8px rgba(0,0,0,.4)}
+figcaption{display:flex;margin-top:16px;font-size:13.5px;color:var(--mut)}
+figcaption .no{font:11px Menlo,monospace;color:var(--v);letter-spacing:.1em;margin-right:14px;padding-top:2px}
+nav{display:flex;justify-content:space-between;padding:18px 5vw 26px;max-width:1480px;width:100%;margin:0 auto}
+nav a{color:#cfd5df;text-decoration:none;font:12px Menlo,monospace;letter-spacing:.05em;
+      border:1px solid transparent;border-radius:8px;padding:8px 14px;max-width:46%}
+nav a:hover{border-color:var(--hair)}
+nav a .t{color:#fff}
+nav a.ghost{opacity:.25;pointer-events:none}
+#toc{position:fixed;inset:0;background:rgba(12,16,22,.96);overflow:auto;padding:40px 5vw 60px;
+     display:none}
+#toc.on{display:block}
+#toc h2{font-size:13px;font-weight:700;color:var(--v);letter-spacing:.25em;margin:34px 0 14px}
+#toc .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+#toc a{color:#cfd5df;text-decoration:none}
+#toc .c{background:#1d2430;border-radius:6px;overflow:hidden;border:1px solid #262f3d;transition:.15s}
+#toc a:hover .c{border-color:var(--v);transform:translateY(-2px)}
+#toc img{border-radius:0;box-shadow:none}
+#toc .cap{padding:9px 12px;font-size:12.5px}
+#toc .cap b{display:block;font-weight:600;color:#eef1f6;margin-bottom:2px}
+@media print{body{background:#fff}header,nav,#bar,#toc{display:none}
+     img{box-shadow:none;border-radius:0}}

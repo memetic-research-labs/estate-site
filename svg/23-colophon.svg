@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>colophon</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 80 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#a860f0"><tspan x="0" y="12.675">HOW THIS WAS MADE</tspan></text>
+    <text transform="matrix(1 0 0 1 80 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">Colophon</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 120 200)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">This manual was typeset by its own subject: a field engineer wrote a stream of drawing commands in Python and</tspan></text>
+    <text transform="matrix(1 0 0 1 120 227)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">let VectorCraft render them — twelve plates, ten essays, two reference pages. The generators live in this</tspan></text>
+    <text transform="matrix(1 0 0 1 120 254)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">repository beside the output, because an artwork kept outside git is a rumor. Every number on every plate is</tspan></text>
+    <text transform="matrix(1 0 0 1 120 281)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">pinned to a receipt dated 2026-12-02; regenerate rather than hand-edit, and the manual will age the way the</tspan></text>
+    <text transform="matrix(1 0 0 1 120 308)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">estate does — through review.</tspan></text>
+    <text transform="matrix(1 0 0 1 120 351)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">Set in Helvetica Neue and Menlo on warm paper, with one accent per persona and a violet-to-pink hairline taken</tspan></text>
+    <text transform="matrix(1 0 0 1 120 378)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">from the Laboratories&apos; own mark — drawn as forty segments, because the renderer has no gradient and the workshop</tspan></text>
+    <text transform="matrix(1 0 0 1 120 405)" x="0" y="15.232" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16" fill="#1a222e"><tspan x="0" y="15.232">has patience.</tspan></text>
+    <text transform="matrix(1 0 0 1 1120 200)" x="0" y="11.7" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" font-weight="bold" fill="#4a5568"><tspan x="0" y="11.7">PALETTE</tspan></text>
+    <circle cx="1132" cy="236" r="9" fill="#f4efe3" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 228)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">paper #F4EFE3</tspan></text>
+    <circle cx="1132" cy="270" r="9" fill="#1a222e" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 262)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">ink #1A222E</tspan></text>
+    <circle cx="1132" cy="304" r="9" fill="#b8891f" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 296)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">architect</tspan></text>
+    <circle cx="1132" cy="338" r="9" fill="#0e6f66" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 330)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">operator</tspan></text>
+    <circle cx="1132" cy="372" r="9" fill="#a93226" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 364)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">reviewer</tspan></text>
+    <circle cx="1132" cy="406" r="9" fill="#2c4e80" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 398)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">gate</tspan></text>
+    <circle cx="1132" cy="440" r="9" fill="#4e6e36" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 432)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">field engineer</tspan></text>
+    <circle cx="1132" cy="474" r="9" fill="#6d3b6b" stroke="#a9a18e" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 1154 466)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" fill="#4a5568"><tspan x="0" y="11.603">transport</tspan></text>
+    <text transform="matrix(1 0 0 1 1120 508)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">brand gradient — violet to pink, sampled from the logo</tspan></text>
+    <rect x="1119.75" y="534" width="8" height="8" fill="#a860f0"/>
+    <rect x="1127.25" y="534" width="8" height="8" fill="#aa62ef"/>
+    <rect x="1134.75" y="534" width="8" height="8" fill="#ac64ef"/>
+    <rect x="1142.25" y="534" width="8" height="8" fill="#ae66ee"/>
+    <rect x="1149.75" y="534" width="8" height="8" fill="#af67ee"/>
+    <rect x="1157.25" y="534" width="8" height="8" fill="#b169ed"/>
+    <rect x="1164.75" y="534" width="8" height="8" fill="#b36bed"/>
+    <rect x="1172.25" y="534" width="8" height="8" fill="#b56dec"/>
+    <rect x="1179.75" y="534" width="8" height="8" fill="#b76fec"/>
+    <rect x="1187.25" y="534" width="8" height="8" fill="#b971eb"/>
+    <rect x="1194.75" y="534" width="8" height="8" fill="#bb73ea"/>
+    <rect x="1202.25" y="534" width="8" height="8" fill="#bc74ea"/>
+    <rect x="1209.75" y="534" width="8" height="8" fill="#be76e9"/>
+    <rect x="1217.25" y="534" width="8" height="8" fill="#c078e9"/>
+    <rect x="1224.75" y="534" width="8" height="8" fill="#c27ae8"/>
+    <rect x="1232.25" y="534" width="8" height="8" fill="#c47ce8"/>
+    <rect x="1239.75" y="534" width="8" height="8" fill="#c67ee7"/>
+    <rect x="1247.25" y="534" width="8" height="8" fill="#c880e7"/>
+    <rect x="1254.75" y="534" width="8" height="8" fill="#c981e6"/>
+    <rect x="1262.25" y="534" width="8" height="8" fill="#cb83e5"/>
+    <rect x="1269.75" y="534" width="8" height="8" fill="#cd85e5"/>
+    <rect x="1277.25" y="534" width="8" height="8" fill="#cf87e4"/>
+    <rect x="1284.75" y="534" width="8" height="8" fill="#d189e4"/>
+    <rect x="1292.25" y="534" width="8" height="8" fill="#d38be3"/>
+    <rect x="1299.75" y="534" width="8" height="8" fill="#d58de3"/>
+    <rect x="1307.25" y="534" width="8" height="8" fill="#d78fe2"/>
+    <rect x="1314.75" y="534" width="8" height="8" fill="#d890e1"/>
+    <rect x="1322.25" y="534" width="8" height="8" fill="#da92e1"/>
+    <rect x="1329.75" y="534" width="8" height="8" fill="#dc94e0"/>
+    <rect x="1337.25" y="534" width="8" height="8" fill="#de96e0"/>
+    <rect x="1344.75" y="534" width="8" height="8" fill="#e098df"/>
+    <rect x="1352.25" y="534" width="8" height="8" fill="#e29adf"/>
+    <rect x="1359.75" y="534" width="8" height="8" fill="#e49cde"/>
+    <rect x="1367.25" y="534" width="8" height="8" fill="#e59dde"/>
+    <rect x="1374.75" y="534" width="8" height="8" fill="#e79fdd"/>
+    <rect x="1382.25" y="534" width="8" height="8" fill="#e9a1dc"/>
+    <rect x="1389.75" y="534" width="8" height="8" fill="#eba3dc"/>
+    <rect x="1397.25" y="534" width="8" height="8" fill="#eda5db"/>
+    <rect x="1404.75" y="534" width="8" height="8" fill="#efa7db"/>
+    <rect x="1412.25" y="534" width="8" height="8" fill="#f1a9da"/>
+    <rect x="1419.75" y="534" width="8" height="8" fill="#f2aada"/>
+    <rect x="1427.25" y="534" width="8" height="8" fill="#f4acd9"/>
+    <rect x="1434.75" y="534" width="8" height="8" fill="#f6aed9"/>
+    <rect x="1442.25" y="534" width="8" height="8" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 120 882)" x="0" y="10.675" xml:space="preserve" font-family="Menlo, monospace" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.675">MEMETIC RESEARCH LABORATORIES · EDITION 2026-12 · ROLES, NOT NAMES</tspan></text>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 24</tspan></text>
+  </g>
+</svg>

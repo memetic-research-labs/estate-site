@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>back</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#1a222e"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="119.75" y="152" width="15.5" height="3" fill="#a860f0"/>
+    <rect x="134.75" y="152" width="15.5" height="3" fill="#ab63ef"/>
+    <rect x="149.75" y="152" width="15.5" height="3" fill="#ae66ee"/>
+    <rect x="164.75" y="152" width="15.5" height="3" fill="#b169ed"/>
+    <rect x="179.75" y="152" width="15.5" height="3" fill="#b46cec"/>
+    <rect x="194.75" y="152" width="15.5" height="3" fill="#b76fec"/>
+    <rect x="209.75" y="152" width="15.5" height="3" fill="#ba72eb"/>
+    <rect x="224.75" y="152" width="15.5" height="3" fill="#bd75ea"/>
+    <rect x="239.75" y="152" width="15.5" height="3" fill="#c078e9"/>
+    <rect x="254.75" y="152" width="15.5" height="3" fill="#c37be8"/>
+    <rect x="269.75" y="152" width="15.5" height="3" fill="#c67ee7"/>
+    <rect x="284.75" y="152" width="15.5" height="3" fill="#c981e6"/>
+    <rect x="299.75" y="152" width="15.5" height="3" fill="#cc84e5"/>
+    <rect x="314.75" y="152" width="15.5" height="3" fill="#cf87e4"/>
+    <rect x="329.75" y="152" width="15.5" height="3" fill="#d189e4"/>
+    <rect x="344.75" y="152" width="15.5" height="3" fill="#d48ce3"/>
+    <rect x="359.75" y="152" width="15.5" height="3" fill="#d78fe2"/>
+    <rect x="374.75" y="152" width="15.5" height="3" fill="#da92e1"/>
+    <rect x="389.75" y="152" width="15.5" height="3" fill="#dd95e0"/>
+    <rect x="404.75" y="152" width="15.5" height="3" fill="#e098df"/>
+    <rect x="419.75" y="152" width="15.5" height="3" fill="#e39bde"/>
+    <rect x="434.75" y="152" width="15.5" height="3" fill="#e69edd"/>
+    <rect x="449.75" y="152" width="15.5" height="3" fill="#e9a1dc"/>
+    <rect x="464.75" y="152" width="15.5" height="3" fill="#eca4dc"/>
+    <rect x="479.75" y="152" width="15.5" height="3" fill="#efa7db"/>
+    <rect x="494.75" y="152" width="15.5" height="3" fill="#f2aada"/>
+    <rect x="509.75" y="152" width="15.5" height="3" fill="#f5add9"/>
+    <rect x="524.75" y="152" width="15.5" height="3" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 120 168)" x="0" y="17.636" xml:space="preserve" font-family="Menlo, monospace" font-size="19" font-weight="bold" fill="#a860f0"><tspan x="0" y="17.636">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 326.72 168)" x="0" y="17.636" xml:space="preserve" font-family="Menlo, monospace" font-size="19" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="17.636">LABORATORIES</tspan></text>
+    <rect x="120" y="216" width="1360" height="1.6" fill="#3a4657"/>
+    <text transform="matrix(1 0 0 1 120 268)" x="0" y="33.15" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="34" font-weight="bold" fill="#f4efe3"><tspan x="0" y="33.15">We did not build a system that trusts machines.</tspan><tspan x="0" y="73.95">We built one where trust is a rung, authority is a label,</tspan><tspan x="0" y="114.75">and every act leaves a receipt the other side can read.</tspan></text>
+    <rect x="120" y="500" width="620" height="1.6" fill="#3a4657"/>
+    <text transform="matrix(1 0 0 1 120 540)" x="0" y="16.184" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="17" fill="#b8c0cc"><tspan x="0" y="16.184">Five personas. Two GitHub Apps. One host. Zero shared credentials.</tspan><tspan x="0" y="36.584">Three timers: 300 s, 600 s, 1800 s. One human arm.</tspan><tspan x="0" y="56.984">Nothing merges alone.</tspan></text>
+    <line x1="1210" y1="700" x2="1380" y2="640" fill="none" stroke="#3a4657" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1210" y1="700" x2="1460" y2="760" fill="none" stroke="#3a4657" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1210" y1="700" x2="1300" y2="820" fill="none" stroke="#3a4657" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1460" y1="760" x2="1430" y2="880" fill="none" stroke="#3a4657" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1380" y1="640" x2="1460" y2="760" fill="none" stroke="#3a4657" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1300" y1="820" x2="1430" y2="880" fill="none" stroke="#3a4657" stroke-width="1.2" stroke-miterlimit="10"/>
+    <circle cx="1210" cy="700" r="26" fill="none" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1380" cy="640" r="16" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1460" cy="760" r="20" fill="none" stroke="#2c4e80" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1300" cy="820" r="14" fill="none" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1430" cy="880" r="12" fill="none" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1210" cy="700" r="8" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 120 916)" x="0" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#7d8794"><tspan x="0" y="10.21">ROLES, NOT NAMES</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 916)" x="520" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#7d8794" text-anchor="end"><tspan x="520" y="10.21">EDITION 2026-12 · ESTATE FIELD MANUAL</tspan></text>
+  </g>
+</svg>

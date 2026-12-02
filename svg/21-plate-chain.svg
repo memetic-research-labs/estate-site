@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>secrets-chain</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 80 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#b8891f"><tspan x="0" y="12.675">PLATE 10 · DOCTRINE</tspan></text>
+    <text transform="matrix(1 0 0 1 80 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">How a value changes the machine — without a hand touching the machine</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 162)" x="0" y="12.852" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" fill="#4a5568"><tspan x="0" y="12.852">Config is code, so it changes exactly the way code does: through the forge, under review, by human merge. Secrets never enter the chain — they stay home in 0600 files and are merged back at install time, fail-closed.</tspan></text>
+    <path d="M92 300 L284 300 C290.627 300 296 305.373 296 312 L296 420 C296 426.627 290.627 432 284 432 L92 432 C85.373 432 80 426.627 80 420 L80 312 C80 305.373 85.373 300 92 300 Z" fill="#f4efe3" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="80" y="300" width="216" height="7" fill="#0e6f66"/>
+    <text transform="matrix(1 0 0 1 96 322)" x="0" y="16.088" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="16.088">PR in the hub</tspan></text>
+    <text transform="matrix(1 0 0 1 96 352)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">value-diff only;</tspan><tspan x="0" y="25.824">secrets = &lt;PRESERVE&gt; sentinels</tspan></text>
+    <line x1="298" y1="366" x2="326" y2="366" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="326,366 317.543,369.078 317.543,362.922" fill="#a9a18e"/>
+    <path d="M340 300 L532 300 C538.627 300 544 305.373 544 312 L544 420 C544 426.627 538.627 432 532 432 L340 432 C333.373 432 328 426.627 328 420 L328 312 C328 305.373 333.373 300 340 300 Z" fill="#f4efe3" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="328" y="300" width="216" height="7" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 344 322)" x="0" y="16.088" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="16.088">human merge</tspan></text>
+    <text transform="matrix(1 0 0 1 344 352)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">the one write-path;</tspan><tspan x="0" y="25.824">the hand is the Audit</tspan></text>
+    <line x1="546" y1="366" x2="574" y2="366" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="574,366 565.543,369.078 565.543,362.922" fill="#a9a18e"/>
+    <path d="M588 300 L780 300 C786.627 300 792 305.373 792 312 L792 420 C792 426.627 786.627 432 780 432 L588 432 C581.373 432 576 426.627 576 420 L576 312 C576 305.373 581.373 300 588 300 Z" fill="#f4efe3" stroke="#4e6e36" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="576" y="300" width="216" height="7" fill="#4e6e36"/>
+    <text transform="matrix(1 0 0 1 592 322)" x="0" y="16.088" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="16.088">canonical pull</tspan></text>
+    <text transform="matrix(1 0 0 1 592 352)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">one checkout does the</tspan><tspan x="0" y="25.824">host&apos;s only network git</tspan></text>
+    <line x1="794" y1="366" x2="822" y2="366" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="822,366 813.543,369.078 813.543,362.922" fill="#a9a18e"/>
+    <path d="M836 300 L1028 300 C1034.627 300 1040 305.373 1040 312 L1040 420 C1040 426.627 1034.627 432 1028 432 L836 432 C829.373 432 824 426.627 824 420 L824 312 C824 305.373 829.373 300 836 300 Z" fill="#f4efe3" stroke="#2c4e80" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="824" y="300" width="216" height="7" fill="#2c4e80"/>
+    <text transform="matrix(1 0 0 1 840 322)" x="0" y="16.088" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="16.088">bundle file</tspan></text>
+    <text transform="matrix(1 0 0 1 840 352)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">fan-out as bytes —</tspan><tspan x="0" y="25.824">no creds, no daemon,</tspan><tspan x="0" y="40.224">no cross-user repo read</tspan></text>
+    <line x1="1042" y1="366" x2="1070" y2="366" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1070,366 1061.543,369.078 1061.543,362.922" fill="#a9a18e"/>
+    <path d="M1084 300 L1276 300 C1282.627 300 1288 305.373 1288 312 L1288 420 C1288 426.627 1282.627 432 1276 432 L1084 432 C1077.373 432 1072 426.627 1072 420 L1072 312 C1072 305.373 1077.373 300 1084 300 Z" fill="#f4efe3" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1072" y="300" width="216" height="7" fill="#a93226"/>
+    <text transform="matrix(1 0 0 1 1088 322)" x="0" y="16.088" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="16.088">deploy.sh</tspan></text>
+    <text transform="matrix(1 0 0 1 1088 352)" x="0" y="12" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="12">verify → install →</tspan><tspan x="0" y="26.4">account&apos;s own belt →</tspan><tspan x="0" y="40.8">rollback on failure</tspan></text>
+    <line x1="1290" y1="366" x2="1318" y2="366" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1318,366 1309.543,369.078 1309.543,362.922" fill="#a9a18e"/>
+    <path d="M1332 300 L1524 300 C1530.627 300 1536 305.373 1536 312 L1536 420 C1536 426.627 1530.627 432 1524 432 L1332 432 C1325.373 432 1320 426.627 1320 420 L1320 312 C1320 305.373 1325.373 300 1332 300 Z" fill="#f4efe3" stroke="#1a222e" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1320" y="300" width="216" height="7" fill="#1a222e"/>
+    <text transform="matrix(1 0 0 1 1336 322)" x="0" y="16.088" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="16.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="16.088">receipt</tspan></text>
+    <text transform="matrix(1 0 0 1 1336 352)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">installed.json names</tspan><tspan x="0" y="25.824">the live commit; next review</tspan><tspan x="0" y="40.224">footer signs the proof</tspan></text>
+    <text transform="matrix(1 0 0 1 80 454)" x="0" y="12.531" xml:space="preserve" font-family="Menlo, monospace" font-size="13.5" fill="#1a222e"><tspan x="0" y="12.531">One command drives stations 3–6:  sudo mrl-deploy &lt;account&gt;  —  idempotent, and it stops (rolled back) rather than guess.</tspan></text>
+    <path d="M94 530 L766 530 C773.732 530 780 536.268 780 544 L780 876 C780 883.732 773.732 890 766 890 L94 890 C86.268 890 80 883.732 80 876 L80 544 C80 536.268 86.268 530 94 530 Z" fill="#eae2cf"/>
+    <text transform="matrix(1 0 0 1 106 552)" x="0" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#b8891f"><tspan x="0" y="13.65">WHERE SECRETS LIVE — and what losing each one buys</tspan></text>
+    <polyline points="106,592 122,600 138,582" fill="none" stroke="#b8891f" stroke-width="2.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 152 584)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">git never carries them</tspan></text>
+    <text transform="matrix(1 0 0 1 152 606)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">config ships &lt;PRESERVE:dotted.path&gt; sentinels; the installer merges the live 0600 file and fails</tspan><tspan x="0" y="25.824">closed on a miss</tspan></text>
+    <polyline points="106,652 122,660 138,642" fill="none" stroke="#b8891f" stroke-width="2.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 152 644)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">mint-time narrowing</tspan></text>
+    <text transform="matrix(1 0 0 1 152 666)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">App tokens are cut narrow at mint, then the belt re-verifies: permissions must equal doctrine exactly,</tspan><tspan x="0" y="25.824">or the daemon exits</tspan></text>
+    <polyline points="106,712 122,720 138,702" fill="none" stroke="#b8891f" stroke-width="2.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 152 704)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">machine accounts hold zero network git</tspan></text>
+    <text transform="matrix(1 0 0 1 152 726)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">no deploy keys (org policy), no ssh, no PATs — the Gate and every account fan out from bundle bytes</tspan></text>
+    <polyline points="106,772 122,780 138,762" fill="none" stroke="#b8891f" stroke-width="2.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 152 764)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">one key, capped, disclosed</tspan></text>
+    <text transform="matrix(1 0 0 1 152 786)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">the review model&apos;s key lives in a 0600 file, has a hard $50 cap, and every review footer says which</tspan><tspan x="0" y="25.824">model spoke</tspan></text>
+    <polyline points="106,832 122,840 138,822" fill="none" stroke="#b8891f" stroke-width="2.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 152 824)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">losing one loses one</tspan></text>
+    <text transform="matrix(1 0 0 1 152 846)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">each persona&apos;s worst-case breach is its own rung: a stolen Reviewer cannot merge; a stolen Gate cannot</tspan><tspan x="0" y="25.824">draft; neither can read the other&apos;s home (0700)</tspan></text>
+    <path d="M834 530 L1506 530 C1513.732 530 1520 536.268 1520 544 L1520 876 C1520 883.732 1513.732 890 1506 890 L834 890 C826.268 890 820 883.732 820 876 L820 544 C820 536.268 826.268 530 834 530 Z" fill="none" stroke="#c9c0ab" stroke-width="1.4" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 846 552)" x="0" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.65">THE RULES THIS PLATE ENFORCES</tspan></text>
+    <text transform="matrix(1 0 0 1 846 584)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">· no editor on the box</tspan></text>
+    <text transform="matrix(1 0 0 1 872 606)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">values change in configs/, under review — never by someone ssh&apos;d in with intent and a Tuesday</tspan></text>
+    <text transform="matrix(1 0 0 1 846 650)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">· the belt outranks the config</tspan></text>
+    <text transform="matrix(1 0 0 1 872 672)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">a merged config the belt rejects is rolled back before the next tick ever sees it</tspan></text>
+    <text transform="matrix(1 0 0 1 846 716)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">· fan-out is dumb on purpose</tspan></text>
+    <text transform="matrix(1 0 0 1 872 738)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">bundles, not services: nothing listens, nothing authenticates, nothing waits to be called</tspan></text>
+    <text transform="matrix(1 0 0 1 846 782)" x="0" y="13.162" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" font-weight="bold" fill="#1a222e"><tspan x="0" y="13.162">· verify by artifact, not by claim</tspan></text>
+    <text transform="matrix(1 0 0 1 872 804)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">the proof a deploy landed is the next review&apos;s footer — generated by the very value that changed</tspan></text>
+    <text transform="matrix(1 0 0 1 846 858)" x="0" y="12.188" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12.5" font-weight="500" fill="#4a5568"><tspan x="0" y="12.188">Errors must name their own cause — finish_reason, rollback, receipt.</tspan></text>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" x="0" y="11" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"><tspan x="0" y="11">Deploy chain proven 2026-12-02: five PRs merged by hand → sudo mrl-deploy → belt PASS on the new model → the very next review&apos;s footer signed the new value in.</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 22</tspan></text>
+  </g>
+</svg>

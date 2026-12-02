@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>cover</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <line x1="1150" y1="300" x2="1320" y2="220" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1150" y1="300" x2="1400" y2="360" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1150" y1="300" x2="1240" y2="470" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1400" y1="360" x2="1470" y2="520" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1240" y1="470" x2="1100" y2="600" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1400" y1="360" x2="1450" y2="160" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1240" y1="470" x2="1330" y2="640" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1100" y1="600" x2="1330" y2="640" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <line x1="1400" y1="360" x2="1330" y2="640" fill="none" stroke="#c9c0ab" stroke-width="1.2" stroke-miterlimit="10"/>
+    <circle cx="1150" cy="300" r="26" fill="none" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1320" cy="220" r="16" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1400" cy="360" r="20" fill="none" stroke="#2c4e80" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1240" cy="470" r="14" fill="none" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1470" cy="520" r="12" fill="none" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1100" cy="600" r="18" fill="none" stroke="#4e6e36" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1330" cy="640" r="11" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1450" cy="160" r="10" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <circle cx="1150" cy="300" r="8" fill="#b8891f"/>
+    <rect x="80" y="120" width="6" height="560" fill="#1a222e"/>
+    <rect x="119.75" y="120" width="15.5" height="3" fill="#a860f0"/>
+    <rect x="134.75" y="120" width="15.5" height="3" fill="#ab63ef"/>
+    <rect x="149.75" y="120" width="15.5" height="3" fill="#af67ee"/>
+    <rect x="164.75" y="120" width="15.5" height="3" fill="#b26aed"/>
+    <rect x="179.75" y="120" width="15.5" height="3" fill="#b66eec"/>
+    <rect x="194.75" y="120" width="15.5" height="3" fill="#b971eb"/>
+    <rect x="209.75" y="120" width="15.5" height="3" fill="#bd75ea"/>
+    <rect x="224.75" y="120" width="15.5" height="3" fill="#c078e9"/>
+    <rect x="239.75" y="120" width="15.5" height="3" fill="#c47ce8"/>
+    <rect x="254.75" y="120" width="15.5" height="3" fill="#c77fe7"/>
+    <rect x="269.75" y="120" width="15.5" height="3" fill="#cb83e6"/>
+    <rect x="284.75" y="120" width="15.5" height="3" fill="#ce86e5"/>
+    <rect x="299.75" y="120" width="15.5" height="3" fill="#d28ae3"/>
+    <rect x="314.75" y="120" width="15.5" height="3" fill="#d58de2"/>
+    <rect x="329.75" y="120" width="15.5" height="3" fill="#d991e1"/>
+    <rect x="344.75" y="120" width="15.5" height="3" fill="#dc94e0"/>
+    <rect x="359.75" y="120" width="15.5" height="3" fill="#e098df"/>
+    <rect x="374.75" y="120" width="15.5" height="3" fill="#e39bde"/>
+    <rect x="389.75" y="120" width="15.5" height="3" fill="#e79fdd"/>
+    <rect x="404.75" y="120" width="15.5" height="3" fill="#eaa2dc"/>
+    <rect x="419.75" y="120" width="15.5" height="3" fill="#eea6db"/>
+    <rect x="434.75" y="120" width="15.5" height="3" fill="#f1a9da"/>
+    <rect x="449.75" y="120" width="15.5" height="3" fill="#f5add9"/>
+    <rect x="464.75" y="120" width="15.5" height="3" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 120 136)" x="0" y="17.636" xml:space="preserve" font-family="Menlo, monospace" font-size="19" font-weight="bold" fill="#a860f0"><tspan x="0" y="17.636">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 326.72 136)" x="0" y="17.636" xml:space="preserve" font-family="Menlo, monospace" font-size="19" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="17.636">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 120 190)" x="0" y="85.8" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="88" font-weight="bold" fill="#1a222e"><tspan x="0" y="85.8">The Autonomous</tspan><tspan x="0" y="191.4">Estate</tspan></text>
+    <text transform="matrix(1 0 0 1 120 430)" x="0" y="20.944" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="22" fill="#4a5568"><tspan x="0" y="20.944">Field manual of a small machine org that runs itself —</tspan><tspan x="0" y="47.344">without ever holding the pen that signs.</tspan></text>
+    <rect x="120" y="545" width="620" height="1.6" fill="#a9a18e"/>
+    <text transform="matrix(1 0 0 1 120 572)" x="0" y="12.067" xml:space="preserve" font-family="Menlo, monospace" font-size="13" fill="#1a222e"><tspan x="0" y="12.067">PREFACE · FIVE PERSONAS · TEN PLATES WITH ESSAYS · GLOSSARY · COLOPHON</tspan></text>
+    <text transform="matrix(1 0 0 1 80 800)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="500" fill="#1a222e"><tspan x="0" y="18.525">Humans set intent and arm.  Machines build, review, and pull the trigger.</tspan><tspan x="0" y="41.325">No one — human or machine — merges alone.</tspan></text>
+    <text transform="matrix(1 0 0 1 1040 948)" x="480" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#4a5568" text-anchor="end"><tspan x="480" y="10.21">EDITION 2026-12 · ROLES, NOT NAMES</tspan></text>
+  </g>
+</svg>

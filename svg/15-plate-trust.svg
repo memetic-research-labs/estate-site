@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>trust-ladder</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 80 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#b8891f"><tspan x="0" y="12.675">PLATE 07 · AUTHORITY</tspan></text>
+    <text transform="matrix(1 0 0 1 80 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">The trust ladder — machines climb, humans arm</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 162)" x="0" y="12.852" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" fill="#4a5568"><tspan x="0" y="12.852">Authority is not a permission flag; it is a rung. Each persona may act only on its rung, and every rung below the gold line is machine-walkable. Nothing crosses the line without a human signature — the label.</tspan></text>
+    <line x1="912.5" y1="208" x2="912.5" y2="840" fill="none" stroke="#b8891f" stroke-width="1.6" stroke-miterlimit="10" stroke-dasharray="8 6"/>
+    <text transform="matrix(1 0 0 1 926.5 206)" x="0" y="11.7" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" font-weight="bold" fill="#b8891f"><tspan x="0" y="11.7">THE ARMING LINE</tspan></text>
+    <text transform="matrix(1 0 0 1 926.5 224)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">machines walk up to here —</tspan></text>
+    <text transform="matrix(1 0 0 1 926.5 240)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">only a human signature crosses</tspan></text>
+    <path d="M112 680 L338 680 C344.627 680 350 685.373 350 692 L350 788 C350 794.627 344.627 800 338 800 L112 800 C105.373 800 100 794.627 100 788 L100 692 C100 685.373 105.373 680 112 680 Z" fill="#eae2cf"/>
+    <rect x="100" y="680" width="250" height="8" fill="#0e6f66"/>
+    <text transform="matrix(1 0 0 1 100 706)" x="125" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#0e6f66" text-anchor="middle"><tspan x="125" y="10.21">RUNG 0</tspan></text>
+    <text transform="matrix(1 0 0 1 112 726)" x="113" y="23.4" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="24" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="23.4">DRAFT</tspan></text>
+    <text transform="matrix(1 0 0 1 112 762)" x="113" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="13.65">The Operator</tspan></text>
+    <text transform="matrix(1 0 0 1 118 786)" x="107" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568" text-anchor="middle"><tspan x="107" y="10.948">branches, pushes, opens PRs — wrong</tspan><tspan x="107" y="24.748">costs a rejected merge</tspan></text>
+    <line x1="352" y1="676" x2="373" y2="676" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="373,676 364.543,679.078 364.543,672.922" fill="#a9a18e"/>
+    <path d="M387 635 L613 635 C619.627 635 625 640.373 625 647 L625 788 C625 794.627 619.627 800 613 800 L387 800 C380.373 800 375 794.627 375 788 L375 647 C375 640.373 380.373 635 387 635 Z" fill="#eae2cf"/>
+    <rect x="375" y="635" width="250" height="8" fill="#a93226"/>
+    <text transform="matrix(1 0 0 1 375 661)" x="125" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#a93226" text-anchor="middle"><tspan x="125" y="10.21">RUNG 1</tspan></text>
+    <text transform="matrix(1 0 0 1 387 681)" x="113" y="23.4" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="24" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="23.4">ADVISE</tspan></text>
+    <text transform="matrix(1 0 0 1 387 717)" x="113" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="13.65">The Reviewer</tspan></text>
+    <text transform="matrix(1 0 0 1 393 741)" x="107" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568" text-anchor="middle"><tspan x="107" y="10.948">verdicts with reasons; approve is an</tspan><tspan x="107" y="24.748">opinion, never an act</tspan></text>
+    <line x1="627" y1="631" x2="648" y2="631" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="648,631 639.543,634.078 639.543,627.922" fill="#a9a18e"/>
+    <path d="M662 590 L888 590 C894.627 590 900 595.373 900 602 L900 788 C900 794.627 894.627 800 888 800 L662 800 C655.373 800 650 794.627 650 788 L650 602 C650 595.373 655.373 590 662 590 Z" fill="#eae2cf"/>
+    <rect x="650" y="590" width="250" height="8" fill="#2c4e80"/>
+    <text transform="matrix(1 0 0 1 650 616)" x="125" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#2c4e80" text-anchor="middle"><tspan x="125" y="10.21">RUNG 2</tspan></text>
+    <text transform="matrix(1 0 0 1 662 636)" x="113" y="23.4" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="24" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="23.4">VERIFY</tspan></text>
+    <text transform="matrix(1 0 0 1 662 672)" x="113" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="13.65">The Gate</tspan></text>
+    <text transform="matrix(1 0 0 1 668 696)" x="107" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568" text-anchor="middle"><tspan x="107" y="10.948">deterministic checks, append-only</tspan><tspan x="107" y="24.748">ledger, 6 merges/day, forbidden paths</tspan></text>
+    <line x1="902" y1="586" x2="923" y2="586" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="923,586 914.543,589.078 914.543,582.922" fill="#a9a18e"/>
+    <path d="M937 480 L1163 480 C1169.627 480 1175 485.373 1175 492 L1175 788 C1175 794.627 1169.627 800 1163 800 L937 800 C930.373 800 925 794.627 925 788 L925 492 C925 485.373 930.373 480 937 480 Z" fill="#b8891f"/>
+    <rect x="925" y="480" width="250" height="8" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 925 506)" x="125" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#f4efe3" text-anchor="middle"><tspan x="125" y="10.21">RUNG 3</tspan></text>
+    <text transform="matrix(1 0 0 1 937 526)" x="113" y="29.25" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="30" font-weight="bold" fill="#f4efe3" text-anchor="middle"><tspan x="113" y="29.25">ARM</tspan></text>
+    <text transform="matrix(1 0 0 1 937 572)" x="113" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#f4efe3" text-anchor="middle"><tspan x="113" y="13.65">The Architect</tspan></text>
+    <text transform="matrix(1 0 0 1 943 598)" x="107" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#f4efe3" text-anchor="middle"><tspan x="107" y="10.948">one human click: the merge-when-green</tspan><tspan x="107" y="24.748">label</tspan></text>
+    <line x1="1177" y1="476" x2="1198" y2="476" fill="none" stroke="#a9a18e" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1198,476 1189.543,479.078 1189.543,472.922" fill="#a9a18e"/>
+    <text transform="matrix(1 0 0 1 865 444)" x="185" y="12.188" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12.5" font-weight="500" fill="#b8891f" text-anchor="middle"><tspan x="185" y="12.188">the only rung a machine can never reach</tspan></text>
+    <path d="M1212 550 L1438 550 C1444.627 550 1450 555.373 1450 562 L1450 788 C1450 794.627 1444.627 800 1438 800 L1212 800 C1205.373 800 1200 794.627 1200 788 L1200 562 C1200 555.373 1205.373 550 1212 550 Z" fill="#eae2cf"/>
+    <rect x="1200" y="550" width="250" height="8" fill="#2c4e80"/>
+    <text transform="matrix(1 0 0 1 1200 576)" x="125" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#2c4e80" text-anchor="middle"><tspan x="125" y="10.21">RUNG 4</tspan></text>
+    <text transform="matrix(1 0 0 1 1212 596)" x="113" y="23.4" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="24" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="23.4">EXECUTE</tspan></text>
+    <text transform="matrix(1 0 0 1 1212 632)" x="113" y="13.65" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="14" font-weight="bold" fill="#1a222e" text-anchor="middle"><tspan x="113" y="13.65">The Gate</tspan></text>
+    <text transform="matrix(1 0 0 1 1218 656)" x="107" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568" text-anchor="middle"><tspan x="107" y="10.948">the pull: merges exactly what was armed,</tspan><tspan x="107" y="24.748">names the reason, logs it</tspan></text>
+    <line x1="100" y1="862" x2="1450" y2="862" fill="none" stroke="#a9a18e" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="1450,862 1440.603,865.42 1440.603,858.58" fill="#a9a18e"/>
+    <text transform="matrix(1 0 0 1 100 876)" x="0" y="10.675" xml:space="preserve" font-family="Menlo, monospace" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.675">more authority  →</tspan></text>
+    <text transform="matrix(1 0 0 1 930 876)" x="520" y="10.675" xml:space="preserve" font-family="Menlo, monospace" font-size="11.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="10.675">and revocation runs the other way, one click down →</tspan></text>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" x="0" y="10.472" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"><tspan x="0" y="10.472">Rungs from tonight, proven: Operator drafted #46 · Reviewer approved it (as opinion) · Gate verified and executed at 69cd9ae · the ARM was the Architect&apos;s hand alone.</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 16</tspan></text>
+  </g>
+</svg>

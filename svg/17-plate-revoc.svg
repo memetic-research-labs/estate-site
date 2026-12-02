@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>revocation</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 80 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#a93226"><tspan x="0" y="12.675">PLATE 08 · CONTROL</tspan></text>
+    <text transform="matrix(1 0 0 1 80 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">The revocation ladder — every rung one click down</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 162)" x="0" y="12.852" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" fill="#4a5568"><tspan x="0" y="12.852">The ladder works because it can be climbed down instantly. Each rung is narrower than the last, needs no cooperation from anything being revoked, and leaves the rest of the estate standing.</tspan></text>
+    <path d="M110 216 L1490 216 C1495.523 216 1500 220.477 1500 226 L1500 298 C1500 303.523 1495.523 308 1490 308 L110 308 C104.477 308 100 303.523 100 298 L100 226 C100 220.477 104.477 216 110 216 Z" fill="#eae2cf"/>
+    <rect x="100" y="216" width="6" height="92" fill="#2c4e80"/>
+    <path d="M130 232 L154.4 232 C156.609 232 158.4 233.791 158.4 236 L158.4 252 C158.4 254.209 156.609 256 154.4 256 L130 256 C127.791 256 126 254.209 126 252 L126 236 C126 233.791 127.791 232 130 232 Z" fill="#2c4e80"/>
+    <text transform="matrix(1 0 0 1 135 237.52)" x="0" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" font-weight="bold" fill="#f4efe3"><tspan x="0" y="11.139">−1</tspan></text>
+    <text transform="matrix(1 0 0 1 188 230)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="bold" fill="#1a222e"><tspan x="0" y="18.525">remove the label</tspan></text>
+    <text transform="matrix(1 0 0 1 188 264)" x="0" y="12.376" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" fill="#4a5568"><tspan x="0" y="12.376">the armed merge simply never happens</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 234)" x="400" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#2c4e80" text-anchor="end"><tspan x="400" y="12.675">un-arm one PR</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 266)" x="400" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" fill="#4a5568" text-anchor="end"><tspan x="400" y="11.139">one click · now</tspan></text>
+    <line x1="800" y1="309" x2="800" y2="327" fill="none" stroke="#a9a18e" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="800,327 797.264,319.482 802.736,319.482" fill="#a9a18e"/>
+    <path d="M110 328 L1490 328 C1495.523 328 1500 332.477 1500 338 L1500 410 C1500 415.523 1495.523 420 1490 420 L110 420 C104.477 420 100 415.523 100 410 L100 338 C100 332.477 104.477 328 110 328 Z" fill="#eae2cf"/>
+    <rect x="100" y="328" width="6" height="92" fill="#2c4e80"/>
+    <path d="M130 344 L154.4 344 C156.609 344 158.4 345.791 158.4 348 L158.4 364 C158.4 366.209 156.609 368 154.4 368 L130 368 C127.791 368 126 366.209 126 364 L126 348 C126 345.791 127.791 344 130 344 Z" fill="#2c4e80"/>
+    <text transform="matrix(1 0 0 1 135 349.52)" x="0" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" font-weight="bold" fill="#f4efe3"><tspan x="0" y="11.139">−2</tspan></text>
+    <text transform="matrix(1 0 0 1 188 342)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="bold" fill="#1a222e"><tspan x="0" y="18.525">close the PR</tspan></text>
+    <text transform="matrix(1 0 0 1 188 376)" x="0" y="12.376" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" fill="#4a5568"><tspan x="0" y="12.376">closed PRs cannot be armed</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 346)" x="400" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#2c4e80" text-anchor="end"><tspan x="400" y="12.675">stop one proposal</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 378)" x="400" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" fill="#4a5568" text-anchor="end"><tspan x="400" y="11.139">two clicks · now</tspan></text>
+    <line x1="800" y1="421" x2="800" y2="439" fill="none" stroke="#a9a18e" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="800,439 797.264,431.482 802.736,431.482" fill="#a9a18e"/>
+    <path d="M110 440 L1490 440 C1495.523 440 1500 444.477 1500 450 L1500 522 C1500 527.523 1495.523 532 1490 532 L110 532 C104.477 532 100 527.523 100 522 L100 450 C100 444.477 104.477 440 110 440 Z" fill="#eae2cf"/>
+    <rect x="100" y="440" width="6" height="92" fill="#4e6e36"/>
+    <path d="M130 456 L154.4 456 C156.609 456 158.4 457.791 158.4 460 L158.4 476 C158.4 478.209 156.609 480 154.4 480 L130 480 C127.791 480 126 478.209 126 476 L126 460 C126 457.791 127.791 456 130 456 Z" fill="#4e6e36"/>
+    <text transform="matrix(1 0 0 1 135 461.52)" x="0" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" font-weight="bold" fill="#f4efe3"><tspan x="0" y="11.139">−3</tspan></text>
+    <text transform="matrix(1 0 0 1 188 454)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="bold" fill="#1a222e"><tspan x="0" y="18.525">pause a daemon</tspan></text>
+    <text transform="matrix(1 0 0 1 188 488)" x="0" y="12.376" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" fill="#4a5568"><tspan x="0" y="12.376">launchd stops the tick; forge stays untouched</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 458)" x="400" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#4e6e36" text-anchor="end"><tspan x="400" y="12.675">silence one persona</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 490)" x="400" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" fill="#4a5568" text-anchor="end"><tspan x="400" y="11.139">one sudo · now</tspan></text>
+    <line x1="800" y1="533" x2="800" y2="551" fill="none" stroke="#a9a18e" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="800,551 797.264,543.482 802.736,543.482" fill="#a9a18e"/>
+    <path d="M110 552 L1490 552 C1495.523 552 1500 556.477 1500 562 L1500 634 C1500 639.523 1495.523 644 1490 644 L110 644 C104.477 644 100 639.523 100 634 L100 562 C100 556.477 104.477 552 110 552 Z" fill="#eae2cf"/>
+    <rect x="100" y="552" width="6" height="92" fill="#0e6f66"/>
+    <path d="M130 568 L154.4 568 C156.609 568 158.4 569.791 158.4 572 L158.4 588 C158.4 590.209 156.609 592 154.4 592 L130 592 C127.791 592 126 590.209 126 588 L126 572 C126 569.791 127.791 568 130 568 Z" fill="#0e6f66"/>
+    <text transform="matrix(1 0 0 1 135 573.52)" x="0" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" font-weight="bold" fill="#f4efe3"><tspan x="0" y="11.139">−4</tspan></text>
+    <text transform="matrix(1 0 0 1 188 566)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="bold" fill="#1a222e"><tspan x="0" y="18.525">revoke an App token</tspan></text>
+    <text transform="matrix(1 0 0 1 188 600)" x="0" y="12.376" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" fill="#4a5568"><tspan x="0" y="12.376">the persona is alive but its GitHub hands are gone</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 570)" x="400" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#0e6f66" text-anchor="end"><tspan x="400" y="12.675">cut a lane</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 602)" x="400" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" fill="#4a5568" text-anchor="end"><tspan x="400" y="11.139">one click · now</tspan></text>
+    <line x1="800" y1="645" x2="800" y2="663" fill="none" stroke="#a9a18e" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="800,663 797.264,655.482 802.736,655.482" fill="#a9a18e"/>
+    <path d="M110 664 L1490 664 C1495.523 664 1500 668.477 1500 674 L1500 746 C1500 751.523 1495.523 756 1490 756 L110 756 C104.477 756 100 751.523 100 746 L100 674 C100 668.477 104.477 664 110 664 Z" fill="#eae2cf"/>
+    <rect x="100" y="664" width="6" height="92" fill="#b8891f"/>
+    <path d="M130 680 L154.4 680 C156.609 680 158.4 681.791 158.4 684 L158.4 700 C158.4 702.209 156.609 704 154.4 704 L130 704 C127.791 704 126 702.209 126 700 L126 684 C126 681.791 127.791 680 130 680 Z" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 135 685.52)" x="0" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" font-weight="bold" fill="#f4efe3"><tspan x="0" y="11.139">−5</tspan></text>
+    <text transform="matrix(1 0 0 1 188 678)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="bold" fill="#1a222e"><tspan x="0" y="18.525">disable the App</tspan></text>
+    <text transform="matrix(1 0 0 1 188 712)" x="0" y="12.376" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" fill="#4a5568"><tspan x="0" y="12.376">Reviewer and Gate lose all repos at once</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 682)" x="400" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#b8891f" text-anchor="end"><tspan x="400" y="12.675">ground both daemons</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 714)" x="400" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" fill="#4a5568" text-anchor="end"><tspan x="400" y="11.139">one click · now</tspan></text>
+    <line x1="800" y1="757" x2="800" y2="775" fill="none" stroke="#a9a18e" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="800,775 797.264,767.482 802.736,767.482" fill="#a9a18e"/>
+    <path d="M110 776 L1490 776 C1495.523 776 1500 780.477 1500 786 L1500 858 C1500 863.523 1495.523 868 1490 868 L110 868 C104.477 868 100 863.523 100 858 L100 786 C100 780.477 104.477 776 110 776 Z" fill="#eae2cf"/>
+    <rect x="100" y="776" width="6" height="92" fill="#a93226"/>
+    <path d="M130 792 L154.4 792 C156.609 792 158.4 793.791 158.4 796 L158.4 812 C158.4 814.209 156.609 816 154.4 816 L130 816 C127.791 816 126 814.209 126 812 L126 796 C126 793.791 127.791 792 130 792 Z" fill="#a93226"/>
+    <text transform="matrix(1 0 0 1 135 797.52)" x="0" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" font-weight="bold" fill="#f4efe3"><tspan x="0" y="11.139">−6</tspan></text>
+    <text transform="matrix(1 0 0 1 188 790)" x="0" y="18.525" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="19" font-weight="bold" fill="#1a222e"><tspan x="0" y="18.525">rotate the secrets</tspan></text>
+    <text transform="matrix(1 0 0 1 188 824)" x="0" y="12.376" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" fill="#4a5568"><tspan x="0" y="12.376">every minted token dies at its 8 h expiry</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 794)" x="400" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#a93226" text-anchor="end"><tspan x="400" y="12.675">scorched earth</tspan></text>
+    <text transform="matrix(1 0 0 1 1074 826)" x="400" y="11.139" xml:space="preserve" font-family="Menlo, monospace" font-size="12" fill="#4a5568" text-anchor="end"><tspan x="400" y="11.139">minutes · rebuild</tspan></text>
+    <text transform="matrix(1 0 0 1 100 902)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="500" fill="#1a222e"><tspan x="0" y="12.675">Nothing on this plate is a plan — every rung above was exercised or belt-tested during the 2026-12 collection week.</tspan></text>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" x="0" y="10.472" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"><tspan x="0" y="10.472">A system whose brakes are also one-person operations is not autonomous; it is unattended. The revocation ladder is what makes the trust ladder honest.</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 18</tspan></text>
+  </g>
+</svg>

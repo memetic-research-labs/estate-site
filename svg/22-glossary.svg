@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>glossary</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 80 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#a860f0"><tspan x="0" y="12.675">WORDS, PLAINLY</tspan></text>
+    <text transform="matrix(1 0 0 1 80 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">Glossary</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 100 196)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">0600 / 0700</tspan></text>
+    <text transform="matrix(1 0 0 1 100 213)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">file / directory permissions: readable only by the owning account. Secrets and homes.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 241)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">arming</tspan></text>
+    <text transform="matrix(1 0 0 1 100 258)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">the Architect&apos;s single act of authority: applying the merge-when-green label.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 286)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">belt</tspan></text>
+    <text transform="matrix(1 0 0 1 100 303)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a self-check a daemon runs on itself; if reality ≠ doctrine, it stops instead of guessing.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 331)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">bundle (git)</tspan></text>
+    <text transform="matrix(1 0 0 1 100 348)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">one file holding commit history — git&apos;s offline mail. How config fans out with zero credentials.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 376)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">cap</tspan></text>
+    <text transform="matrix(1 0 0 1 100 393)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a hard budget: five reviews per run, sixty a day, six merges a day. Exhaustion looks like silence.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 421)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">checkout</tspan></text>
+    <text transform="matrix(1 0 0 1 100 438)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a working copy of a repository. Every account keeps its own; nobody borrows another&apos;s.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 466)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">DM</tspan></text>
+    <text transform="matrix(1 0 0 1 100 483)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">direct message — here, an end-to-end encrypted one. The only command channel from the outside world.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 511)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">diff</tspan></text>
+    <text transform="matrix(1 0 0 1 100 528)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">the exact set of changes a pull request introduces. The only artifact a review needs.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 556)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">forge</tspan></text>
+    <text transform="matrix(1 0 0 1 100 573)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">GitHub, from the estate&apos;s point of view: where diffs, verdicts and labels get hammered and filed.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 601)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">head / sha</tspan></text>
+    <text transform="matrix(1 0 0 1 100 618)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">the identity of a commit. A new commit moves the head; reviews pinned to a stale head mean nothing.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 646)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">LaunchDaemon</tspan></text>
+    <text transform="matrix(1 0 0 1 100 663)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a macOS job run by root on a timer or event — how the estate&apos;s clocks actually tick.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 691)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">ledger</tspan></text>
+    <text transform="matrix(1 0 0 1 100 708)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">the gate&apos;s append-only diary: every merge and refusal, with reasons and the day&apos;s tally.</tspan></text>
+    <text transform="matrix(1 0 0 1 100 736)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">MLS</tspan></text>
+    <text transform="matrix(1 0 0 1 100 753)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">Messaging Layer Security — group encryption with ratcheting keys. What keeps the chat private from its own relays.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 196)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">GitHub App / installation token</tspan></text>
+    <text transform="matrix(1 0 0 1 830 213)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a scoped identity an app mints per install; cut narrow, then belt-checked.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 241)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">pull request (PR)</tspan></text>
+    <text transform="matrix(1 0 0 1 830 258)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a proposed change plus its dossier: diff, checks, verdicts. The machine&apos;s only allowed voice.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 286)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">Nostr</tspan></text>
+    <text transform="matrix(1 0 0 1 830 303)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a dumb, decentralized message relay protocol. Carries ciphertext, asks no questions, stores no keys.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 331)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">receipt</tspan></text>
+    <text transform="matrix(1 0 0 1 830 348)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">an artifact naming what actually ran: the commit, the model, the reason. The currency of this estate.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 376)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">relay</tspan></text>
+    <text transform="matrix(1 0 0 1 830 393)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a Nostr server forwarding sealed messages. Compromise it and you own ciphertext.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 421)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">rubric</tspan></text>
+    <text transform="matrix(1 0 0 1 830 438)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a repository&apos;s written review rules, read from the base branch — a branch cannot edit its own judge.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 466)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">rung</tspan></text>
+    <text transform="matrix(1 0 0 1 830 483)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">one level of the trust ladder. Standing one rung up never unlocks the next one.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 511)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">sentinel</tspan></text>
+    <text transform="matrix(1 0 0 1 830 528)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">a &lt;PRESERVE:dotted.path&gt; placeholder in config git — a secret&apos;s address, never its value.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 556)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">footer</tspan></text>
+    <text transform="matrix(1 0 0 1 830 573)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">every review&apos;s signature line: the model that actually spoke. A deploy proves itself here.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 601)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">White Noise</tspan></text>
+    <text transform="matrix(1 0 0 1 830 618)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">the encrypted-messaging app on the phone: MLS groups over Nostr relays.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 646)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">key rotation</tspan></text>
+    <text transform="matrix(1 0 0 1 830 663)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">changing secrets so every minted token dies on schedule. The last brake.</tspan></text>
+    <text transform="matrix(1 0 0 1 830 691)" x="0" y="11.603" xml:space="preserve" font-family="Menlo, monospace" font-size="12.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="11.603">fail-closed</tspan></text>
+    <text transform="matrix(1 0 0 1 830 708)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">when a check cannot confirm, the machine stops. Silence beats a wrong merge.</tspan></text>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" x="0" y="10.472" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"><tspan x="0" y="10.472">Half of automation is vocabulary; the other half is refusing to merge before you understand it.</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 23</tspan></text>
+  </g>
+</svg>

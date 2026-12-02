@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>map</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="1600" height="1000" fill="#f4efe3"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 80 64)" x="0" y="12.675" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13" font-weight="bold" fill="#0e6f66"><tspan x="0" y="12.675">PLATE 06 · HOW THEY TALK</tspan></text>
+    <text transform="matrix(1 0 0 1 80 86)" x="0" y="39" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40" font-weight="bold" fill="#1a222e"><tspan x="0" y="39">The estate, as a wiring diagram</tspan></text>
+    <rect x="80" y="148" width="1440" height="1.6" fill="#a9a18e"/>
+    <rect x="79.75" y="145" width="13" height="2.2" fill="#a860f0"/>
+    <rect x="92.25" y="145" width="13" height="2.2" fill="#ab63ef"/>
+    <rect x="104.75" y="145" width="13" height="2.2" fill="#af67ee"/>
+    <rect x="117.25" y="145" width="13" height="2.2" fill="#b26aed"/>
+    <rect x="129.75" y="145" width="13" height="2.2" fill="#b66eec"/>
+    <rect x="142.25" y="145" width="13" height="2.2" fill="#b971eb"/>
+    <rect x="154.75" y="145" width="13" height="2.2" fill="#bd75ea"/>
+    <rect x="167.25" y="145" width="13" height="2.2" fill="#c078e9"/>
+    <rect x="179.75" y="145" width="13" height="2.2" fill="#c47ce8"/>
+    <rect x="192.25" y="145" width="13" height="2.2" fill="#c77fe7"/>
+    <rect x="204.75" y="145" width="13" height="2.2" fill="#cb83e6"/>
+    <rect x="217.25" y="145" width="13" height="2.2" fill="#ce86e5"/>
+    <rect x="229.75" y="145" width="13" height="2.2" fill="#d28ae3"/>
+    <rect x="242.25" y="145" width="13" height="2.2" fill="#d58de2"/>
+    <rect x="254.75" y="145" width="13" height="2.2" fill="#d991e1"/>
+    <rect x="267.25" y="145" width="13" height="2.2" fill="#dc94e0"/>
+    <rect x="279.75" y="145" width="13" height="2.2" fill="#e098df"/>
+    <rect x="292.25" y="145" width="13" height="2.2" fill="#e39bde"/>
+    <rect x="304.75" y="145" width="13" height="2.2" fill="#e79fdd"/>
+    <rect x="317.25" y="145" width="13" height="2.2" fill="#eaa2dc"/>
+    <rect x="329.75" y="145" width="13" height="2.2" fill="#eea6db"/>
+    <rect x="342.25" y="145" width="13" height="2.2" fill="#f1a9da"/>
+    <rect x="354.75" y="145" width="13" height="2.2" fill="#f5add9"/>
+    <rect x="367.25" y="145" width="13" height="2.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 160)" x="0" y="12.852" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="13.5" fill="#4a5568"><tspan x="0" y="12.852">Two transports and one bus. Every message a machine sends travels the encrypted chat path (White Noise / MLS), the forge (GitHub), or the Marmot socket on the last hop into a working agent. Nothing crosses a zone boundary</tspan><tspan x="0" y="29.052">anonymously — every lane is a named protocol.</tspan></text>
+    <path d="M86 230 L354 230 C362.837 230 370 237.163 370 246 L370 464 C370 472.837 362.837 480 354 480 L86 480 C77.163 480 70 472.837 70 464 L70 246 C70 237.163 77.163 230 86 230 Z" fill="none" stroke="#b8891f" stroke-width="1.4" stroke-miterlimit="10" stroke-dasharray="7 6"/>
+    <rect x="88" y="219" width="99.4" height="22" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 97 222)" x="0" y="11.7" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" font-weight="bold" fill="#b8891f"><tspan x="0" y="11.7">HUMAN WORLD</tspan></text>
+    <path d="M486 230 L754 230 C762.837 230 770 237.163 770 246 L770 464 C770 472.837 762.837 480 754 480 L486 480 C477.163 480 470 472.837 470 464 L470 246 C470 237.163 477.163 230 486 230 Z" fill="none" stroke="#6d3b6b" stroke-width="1.4" stroke-miterlimit="10" stroke-dasharray="7 6"/>
+    <rect x="488" y="219" width="195.6" height="22" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 497 222)" x="0" y="11.7" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" font-weight="bold" fill="#6d3b6b"><tspan x="0" y="11.7">WHITE NOISE · MLS RELAYS</tspan></text>
+    <path d="M1146 230 L1514 230 C1522.837 230 1530 237.163 1530 246 L1530 464 C1530 472.837 1522.837 480 1514 480 L1146 480 C1137.163 480 1130 472.837 1130 464 L1130 246 C1130 237.163 1137.163 230 1146 230 Z" fill="none" stroke="#1a222e" stroke-width="1.4" stroke-miterlimit="10" stroke-dasharray="7 6"/>
+    <rect x="1148" y="219" width="151.2" height="22" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 1157 222)" x="0" y="11.7" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" font-weight="bold" fill="#1a222e"><tspan x="0" y="11.7">THE FORGE · GITHUB</tspan></text>
+    <path d="M86 560 L1514 560 C1522.837 560 1530 567.163 1530 576 L1530 919 C1530 927.837 1522.837 935 1514 935 L86 935 C77.163 935 70 927.837 70 919 L70 576 C70 567.163 77.163 560 86 560 Z" fill="none" stroke="#4e6e36" stroke-width="1.4" stroke-miterlimit="10" stroke-dasharray="7 6"/>
+    <rect x="88" y="549" width="410.2" height="22" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 97 552)" x="0" y="11.7" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" font-weight="bold" fill="#4e6e36"><tspan x="0" y="11.7">ESTATE HOST — ONE MACHINE, STRICTLY SEPARATE ACCOUNTS</tspan></text>
+    <path d="M112 268 L328 268 C334.627 268 340 273.373 340 280 L340 342 C340 348.627 334.627 354 328 354 L112 354 C105.373 354 100 348.627 100 342 L100 280 C100 273.373 105.373 268 112 268 Z" fill="#f4efe3" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="100" y="268" width="6" height="86" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 122 282)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">The Architect</tspan></text>
+    <text transform="matrix(1 0 0 1 122 310)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">one human · intent + keys</tspan></text>
+    <path d="M142 388 L298 388 C304.627 388 310 393.373 310 400 L310 444 C310 450.627 304.627 456 298 456 L142 456 C135.373 456 130 450.627 130 444 L130 400 C130 393.373 135.373 388 142 388 Z" fill="#f4efe3" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="130" y="388" width="6" height="68" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 152 402)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Phone</tspan></text>
+    <text transform="matrix(1 0 0 1 152 430)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">MLS chat app</tspan></text>
+    <path d="M512 296 L728 296 C734.627 296 740 301.373 740 308 L740 358 C740 364.627 734.627 370 728 370 L512 370 C505.373 370 500 364.627 500 358 L500 308 C500 301.373 505.373 296 512 296 Z" fill="#f4efe3" stroke="#6d3b6b" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="500" y="296" width="6" height="74" fill="#6d3b6b"/>
+    <text transform="matrix(1 0 0 1 522 310)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">MLS relay ×2</tspan></text>
+    <text transform="matrix(1 0 0 1 522 338)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">EU + US · sealed groups</tspan></text>
+    <text transform="matrix(1 0 0 1 490 400)" x="0" y="10.948" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11.5" fill="#4a5568"><tspan x="0" y="10.948">The relay stores ciphertext</tspan><tspan x="0" y="24.748">only — keys never leave</tspan><tspan x="0" y="38.548">the devices.</tspan></text>
+    <path d="M1162 258 L1308 258 C1314.627 258 1320 263.373 1320 270 L1320 314 C1320 320.627 1314.627 326 1308 326 L1162 326 C1155.373 326 1150 320.627 1150 314 L1150 270 C1150 263.373 1155.373 258 1162 258 Z" fill="#f4efe3" stroke="#1a222e" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1150" y="258" width="6" height="68" fill="#1a222e"/>
+    <text transform="matrix(1 0 0 1 1172 272)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Repos</tspan></text>
+    <text transform="matrix(1 0 0 1 1172 300)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">code + docs</tspan></text>
+    <path d="M1362 258 L1488 258 C1494.627 258 1500 263.373 1500 270 L1500 314 C1500 320.627 1494.627 326 1488 326 L1362 326 C1355.373 326 1350 320.627 1350 314 L1350 270 C1350 263.373 1355.373 258 1362 258 Z" fill="#f4efe3" stroke="#1a222e" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1350" y="258" width="6" height="68" fill="#1a222e"/>
+    <text transform="matrix(1 0 0 1 1372 272)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">PRs</tspan></text>
+    <text transform="matrix(1 0 0 1 1372 300)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">the only voice</tspan></text>
+    <path d="M1162 356 L1308 356 C1314.627 356 1320 361.373 1320 368 L1320 412 C1320 418.627 1314.627 424 1308 424 L1162 424 C1155.373 424 1150 418.627 1150 412 L1150 368 C1150 361.373 1155.373 356 1162 356 Z" fill="#f4efe3" stroke="#1a222e" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1150" y="356" width="6" height="68" fill="#1a222e"/>
+    <text transform="matrix(1 0 0 1 1172 370)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Labels</tspan></text>
+    <text transform="matrix(1 0 0 1 1172 398)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">arm / hold</tspan></text>
+    <path d="M1362 356 L1488 356 C1494.627 356 1500 361.373 1500 368 L1500 412 C1500 418.627 1494.627 424 1488 424 L1362 424 C1355.373 424 1350 418.627 1350 412 L1350 368 C1350 361.373 1355.373 356 1362 356 Z" fill="#f4efe3" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1350" y="356" width="6" height="68" fill="#a93226"/>
+    <text transform="matrix(1 0 0 1 1372 370)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Reviews</tspan></text>
+    <text transform="matrix(1 0 0 1 1372 398)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">verdicts</tspan></text>
+    <path d="M122 610 L398 610 C404.627 610 410 615.373 410 622 L410 694 C410 700.627 404.627 706 398 706 L122 706 C115.373 706 110 700.627 110 694 L110 622 C110 615.373 115.373 610 122 610 Z" fill="#f4efe3" stroke="#4e6e36" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="110" y="610" width="6" height="96" fill="#4e6e36"/>
+    <text transform="matrix(1 0 0 1 132 624)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Field Engineer</tspan></text>
+    <text transform="matrix(1 0 0 1 132 652)" x="0" y="12" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="12">wn-agent bridge → session</tspan></text>
+    <path d="M482 610 L728 610 C734.627 610 740 615.373 740 622 L740 694 C740 700.627 734.627 706 728 706 L482 706 C475.373 706 470 700.627 470 694 L470 622 C470 615.373 475.373 610 482 610 Z" fill="#f4efe3" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="470" y="610" width="6" height="96" fill="#0e6f66"/>
+    <text transform="matrix(1 0 0 1 492 624)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">The Operator</tspan></text>
+    <text transform="matrix(1 0 0 1 492 652)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">sessions + patrol timer</tspan></text>
+    <path d="M122 800 L398 800 C404.627 800 410 805.373 410 812 L410 884 C410 890.627 404.627 896 398 896 L122 896 C115.373 896 110 890.627 110 884 L110 812 C110 805.373 115.373 800 122 800 Z" fill="#f4efe3" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="110" y="800" width="6" height="96" fill="#0e6f66"/>
+    <text transform="matrix(1 0 0 1 132 814)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Local inference</tspan></text>
+    <text transform="matrix(1 0 0 1 132 842)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">the models, on-machine</tspan></text>
+    <path d="M482 800 L728 800 C734.627 800 740 805.373 740 812 L740 884 C740 890.627 734.627 896 728 896 L482 896 C475.373 896 470 890.627 470 884 L470 812 C470 805.373 475.373 800 482 800 Z" fill="#f4efe3" stroke="#4e6e36" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="470" y="800" width="6" height="96" fill="#4e6e36"/>
+    <text transform="matrix(1 0 0 1 492 814)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Marmot sockets</tspan></text>
+    <text transform="matrix(1 0 0 1 492 842)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">unix · 0700 homes</tspan></text>
+    <path d="M812 690 L1018 690 C1024.627 690 1030 695.373 1030 702 L1030 774 C1030 780.627 1024.627 786 1018 786 L812 786 C805.373 786 800 780.627 800 774 L800 702 C800 695.373 805.373 690 812 690 Z" fill="#f4efe3" stroke="#2c4e80" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="800" y="690" width="6" height="96" fill="#2c4e80"/>
+    <text transform="matrix(1 0 0 1 822 704)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">The Gate</tspan></text>
+    <text transform="matrix(1 0 0 1 822 732)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">5-min runner · fetch-only key</tspan></text>
+    <path d="M1212 600 L1488 600 C1494.627 600 1500 605.373 1500 612 L1500 674 C1500 680.627 1494.627 686 1488 686 L1212 686 C1205.373 686 1200 680.627 1200 674 L1200 612 C1200 605.373 1205.373 600 1212 600 Z" fill="#f4efe3" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1200" y="600" width="6" height="86" fill="#a93226"/>
+    <text transform="matrix(1 0 0 1 1222 614)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">The Reviewer</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 642)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">10-min poller · advisory</tspan></text>
+    <path d="M1212 780 L1488 780 C1494.627 780 1500 785.373 1500 792 L1500 854 C1500 860.627 1494.627 866 1488 866 L1212 866 C1205.373 866 1200 860.627 1200 854 L1200 792 C1200 785.373 1205.373 780 1212 780 Z" fill="#f4efe3" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="1200" y="780" width="6" height="86" fill="#a93226"/>
+    <text transform="matrix(1 0 0 1 1222 794)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Cloud inference</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 822)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">declared external path</tspan></text>
+    <path d="M812 826 L1018 826 C1024.627 826 1030 831.373 1030 838 L1030 892 C1030 898.627 1024.627 904 1018 904 L812 904 C805.373 904 800 898.627 800 892 L800 838 C800 831.373 805.373 826 812 826 Z" fill="#f4efe3" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <rect x="800" y="826" width="6" height="78" fill="#b8891f"/>
+    <text transform="matrix(1 0 0 1 822 840)" x="0" y="17.55" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="18" font-weight="bold" fill="#1a222e"><tspan x="0" y="17.55">Canonical hub</tspan></text>
+    <text transform="matrix(1 0 0 1 822 868)" x="0" y="11.424" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="12" fill="#4a5568"><tspan x="0" y="11.424">one checkout · the host&apos;s only</tspan><tspan x="0" y="25.824">network git</tspan></text>
+    <line x1="220" y1="354" x2="220" y2="388" fill="none" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="220,388 216.238,377.663 223.762,377.663" fill="#b8891f"/>
+    <line x1="310" y1="400" x2="500" y2="350" fill="none" stroke="#6d3b6b" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="500,350 490.961,356.269 489.046,348.992" fill="#6d3b6b"/>
+    <rect x="365.31" y="358" width="75.38" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 350.31 360)" x="52.69" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#6d3b6b" text-anchor="middle"><tspan x="52.69" y="10.21">MLS · wss</tspan></text>
+    <polyline points="700,370 700,540 240,540 240,610" fill="none" stroke="#6d3b6b" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="240,610 236.238,599.663 243.762,599.663" fill="#6d3b6b"/>
+    <rect x="384.57" y="530" width="170.86" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 369.57 532)" x="100.43" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#6d3b6b" text-anchor="middle"><tspan x="100.43" y="10.21">sealed payload → bridge</tspan></text>
+    <polyline points="170,354 170,505 1060,505 1060,392 1150,392" fill="none" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1150,392 1139.663,395.762 1139.663,388.238" fill="#b8891f"/>
+    <rect x="532.98" y="495" width="164.04" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 517.98 497)" x="97.02" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#b8891f" text-anchor="middle"><tspan x="97.02" y="10.21">arm — one act: a label</tspan></text>
+    <polyline points="605,610 605,522 1090,522 1090,292 1350,292" fill="none" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1350,292 1339.663,295.762 1339.663,288.238" fill="#0e6f66"/>
+    <rect x="723.65" y="512" width="252.7" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 708.65 514)" x="141.35" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#0e6f66" text-anchor="middle"><tspan x="141.35" y="10.21">open PRs · reply · push (App token)</tspan></text>
+    <polyline points="915,690 915,462 1175,462 1175,424" fill="none" stroke="#2c4e80" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1175,424 1178.762,434.337 1171.238,434.337" fill="#2c4e80"/>
+    <rect x="963.21" y="452" width="143.58" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 948.21 454)" x="86.79" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#2c4e80" text-anchor="middle"><tspan x="86.79" y="10.21">merge armed (6/day)</tspan></text>
+    <polyline points="1290,600 1290,500 1425,500 1425,424" fill="none" stroke="#a93226" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1425,424 1428.762,434.337 1421.238,434.337" fill="#a93226"/>
+    <rect x="1269.8" y="490" width="150.4" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 1254.8 492)" x="90.2" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#a93226" text-anchor="middle"><tspan x="90.2" y="10.21">poll + verdict (App)</tspan></text>
+    <line x1="1350" y1="686" x2="1350" y2="780" fill="none" stroke="#a93226" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="5 5"/>
+    <polygon points="1350,780 1346.238,769.663 1353.762,769.663" fill="#a93226"/>
+    <rect x="1383.44" y="718" width="123.12" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 1368.44 720)" x="76.56" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#a93226" text-anchor="middle"><tspan x="76.56" y="10.21">the one door out</tspan></text>
+    <polyline points="240,706 240,752 605,752 605,800" fill="none" stroke="#4e6e36" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="605,800 601.238,789.663 608.762,789.663" fill="#4e6e36"/>
+    <rect x="314.11" y="742" width="211.78" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 299.11 744)" x="120.89" y="10.21" xml:space="preserve" font-family="Menlo, monospace" font-size="11" fill="#4e6e36" text-anchor="middle"><tspan x="120.89" y="10.21">Marmot protocol · unix socket</tspan></text>
+    <line x1="470" y1="848" x2="410" y2="848" fill="none" stroke="#0e6f66" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="410,848 420.337,844.238 420.337,851.762" fill="#0e6f66"/>
+    <rect x="402" y="812" width="76" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 387 814)" x="53" y="9.282" xml:space="preserve" font-family="Menlo, monospace" font-size="10" fill="#0e6f66" text-anchor="middle"><tspan x="53" y="9.282">local only</tspan></text>
+    <line x1="915" y1="826" x2="915" y2="786" fill="none" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="5 4"/>
+    <polygon points="915,786 918.762,796.337 911.238,796.337" fill="#b8891f"/>
+    <rect x="959.4" y="796" width="51.2" height="20" fill="#f4efe3"/>
+    <text transform="matrix(1 0 0 1 944.4 798)" x="40.6" y="9.282" xml:space="preserve" font-family="Menlo, monospace" font-size="10" fill="#b8891f" text-anchor="middle"><tspan x="40.6" y="9.282">bundle</tspan></text>
+    <polyline points="1030,865 1150,865 1150,640 1200,640" fill="none" stroke="#b8891f" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="5 4"/>
+    <polygon points="1200,640 1189.663,643.762 1189.663,636.238" fill="#b8891f"/>
+    <rect x="79.75" y="934" width="40.5" height="1.2" fill="#a860f0"/>
+    <rect x="119.75" y="934" width="40.5" height="1.2" fill="#aa62ef"/>
+    <rect x="159.75" y="934" width="40.5" height="1.2" fill="#ad65ef"/>
+    <rect x="199.75" y="934" width="40.5" height="1.2" fill="#af67ee"/>
+    <rect x="239.75" y="934" width="40.5" height="1.2" fill="#b169ed"/>
+    <rect x="279.75" y="934" width="40.5" height="1.2" fill="#b36bed"/>
+    <rect x="319.75" y="934" width="40.5" height="1.2" fill="#b66eec"/>
+    <rect x="359.75" y="934" width="40.5" height="1.2" fill="#b870eb"/>
+    <rect x="399.75" y="934" width="40.5" height="1.2" fill="#ba72eb"/>
+    <rect x="439.75" y="934" width="40.5" height="1.2" fill="#bd75ea"/>
+    <rect x="479.75" y="934" width="40.5" height="1.2" fill="#bf77e9"/>
+    <rect x="519.75" y="934" width="40.5" height="1.2" fill="#c179e8"/>
+    <rect x="559.75" y="934" width="40.5" height="1.2" fill="#c37be8"/>
+    <rect x="599.75" y="934" width="40.5" height="1.2" fill="#c67ee7"/>
+    <rect x="639.75" y="934" width="40.5" height="1.2" fill="#c880e6"/>
+    <rect x="679.75" y="934" width="40.5" height="1.2" fill="#ca82e6"/>
+    <rect x="719.75" y="934" width="40.5" height="1.2" fill="#cd85e5"/>
+    <rect x="759.75" y="934" width="40.5" height="1.2" fill="#cf87e4"/>
+    <rect x="799.75" y="934" width="40.5" height="1.2" fill="#d189e4"/>
+    <rect x="839.75" y="934" width="40.5" height="1.2" fill="#d38be3"/>
+    <rect x="879.75" y="934" width="40.5" height="1.2" fill="#d68ee2"/>
+    <rect x="919.75" y="934" width="40.5" height="1.2" fill="#d890e2"/>
+    <rect x="959.75" y="934" width="40.5" height="1.2" fill="#da92e1"/>
+    <rect x="999.75" y="934" width="40.5" height="1.2" fill="#dd95e0"/>
+    <rect x="1039.75" y="934" width="40.5" height="1.2" fill="#df97e0"/>
+    <rect x="1079.75" y="934" width="40.5" height="1.2" fill="#e199df"/>
+    <rect x="1119.75" y="934" width="40.5" height="1.2" fill="#e39bde"/>
+    <rect x="1159.75" y="934" width="40.5" height="1.2" fill="#e69edd"/>
+    <rect x="1199.75" y="934" width="40.5" height="1.2" fill="#e8a0dd"/>
+    <rect x="1239.75" y="934" width="40.5" height="1.2" fill="#eaa2dc"/>
+    <rect x="1279.75" y="934" width="40.5" height="1.2" fill="#eda5db"/>
+    <rect x="1319.75" y="934" width="40.5" height="1.2" fill="#efa7db"/>
+    <rect x="1359.75" y="934" width="40.5" height="1.2" fill="#f1a9da"/>
+    <rect x="1399.75" y="934" width="40.5" height="1.2" fill="#f3abd9"/>
+    <rect x="1439.75" y="934" width="40.5" height="1.2" fill="#f6aed9"/>
+    <rect x="1479.75" y="934" width="40.5" height="1.2" fill="#f8b0d8"/>
+    <text transform="matrix(1 0 0 1 80 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#a860f0"><tspan x="0" y="9.746">MEMETIC RESEARCH </tspan></text>
+    <text transform="matrix(1 0 0 1 194.24 946)" x="0" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#f8b0d8"><tspan x="0" y="9.746">LABORATORIES</tspan></text>
+    <text transform="matrix(1 0 0 1 80 964)" x="0" y="10.472" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="11" fill="#4a5568"><tspan x="0" y="10.472">Every box is a real account or service; every lane is a named protocol. Config reaches each account the same way: the operator pulls the canonical hub (the host&apos;s only network git) and hands it</tspan><tspan x="0" y="23.672">over as a bundle — bytes, no credentials.</tspan></text>
+    <text transform="matrix(1 0 0 1 1000 946)" x="520" y="9.746" xml:space="preserve" font-family="Menlo, monospace" font-size="10.5" fill="#4a5568" text-anchor="end"><tspan x="520" y="9.746">ESTATE FIELD MANUAL · 14</tspan></text>
+  </g>
+</svg>
